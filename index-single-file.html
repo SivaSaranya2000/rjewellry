@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RJ Jewellery | Gold &amp; Silver Jewellery in Nagercoil</title>
+<meta name="theme-color" content="#fbf8f2">
+<meta name="description" content="RJ Jewellery, Meenakshipuram, Nagercoil. Haram, bangles, rings, bracelets, jhumka earrings and silver collection.">
+<link href="vendor/bootstrap.min.css" rel="stylesheet">
+<style>
+@font-face{font-family:'Cormorant Garamond';src:url('vendor/fonts/cormorant.ttf') format('truetype');font-weight:300 700;font-display:swap}
+@font-face{font-family:'Inter';src:url('vendor/fonts/inter.ttf') format('truetype');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Bitter';src:url('vendor/fonts/bitter.ttf') format('truetype');font-weight:100 900;font-display:swap}
+:root{--gold:#a97c2f;--gold2:#e9c46a;--brown:#4e2f10;--cream:#fbf8f2;--maroon:#6d0f1a;--ink:#1d1410}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:'Inter',sans-serif;color:var(--ink);background:var(--cream)}
+h1,h2,h3,h4,.serif{font-family:'Cormorant Garamond',serif}
+.gold-t{background:linear-gradient(90deg,#b8862b,#e0b030,#9a6a0a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.silver-t{background:linear-gradient(90deg,#6c7380,#aab0ba,#5d6470);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{letter-spacing:.35em;font-size:.78rem;text-transform:uppercase;color:var(--gold);font-weight:500}
+/* navbar */
+.navbar{transition:.3s;padding:.9rem 0;}
+.navbar.solid{background:rgba(251,248,242,.97);padding:.5rem 0;box-shadow:0 4px 20px #4e2f1214}
+.navbar-brand{font-family:'Cormorant Garamond',serif;font-weight:700;letter-spacing:.18em;color:var(--brown)!important}
+.navbar-brand b{display:inline-grid;place-items:center;width:38px;height:38px;border:2px solid var(--gold);border-radius:50%;margin-right:.6rem;font-size:.95rem;letter-spacing:0}
+.nav-link{color:var(--brown)!important;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem;position:relative}
+.nav-link.active,.nav-link:hover{color:var(--gold)!important}
+.nav-link::after{content:"";position:absolute;left:.5rem;right:.5rem;bottom:2px;height:1px;background:var(--gold);transform:scaleX(0);transition:.3s}
+.nav-link.active::after,.nav-link:hover::after{transform:scaleX(1)}
+.navbar-toggler{border-color:#4e2f1055}
+@media(max-width:991px){.navbar-collapse{background:#fbf8f2;box-shadow:0 10px 30px #0002;padding:1rem;border-radius:10px;margin-top:.6rem}}
+/* hero */
+#home{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;color:var(--ink);padding:7rem 0 4rem;background:radial-gradient(circle at 78% 45%,#f1e2bd 0,#fbf8f2 55%,#f6efe0 100%)}
+#home::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 40%,rgba(184,134,43,.10) 50%,transparent 60%);animation:sweep 7s infinite}
+@keyframes sweep{0%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
+.spark{position:absolute;width:4px;height:4px;background:#c9961a;border-radius:50%;opacity:0;animation:tw 4s infinite}
+@keyframes tw{0%,100%{opacity:0;transform:scale(.4)}50%{opacity:.9;transform:scale(1.4)}}
+#home h1{color:var(--brown);font-size:clamp(2.8rem,6.5vw,5.4rem);line-height:1.02;font-weight:600}
+.lead-s{color:#6b5a49;max-width:34rem;font-weight:300}
+.btn-gold{background:linear-gradient(135deg,#f3d36a,#b8862b);color:#2a1a05;border:0;border-radius:50px;padding:.8rem 2rem;font-weight:600;letter-spacing:.05em}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 10px 25px #b8862b66;color:#2a1a05}
+.btn-line{border:1px solid var(--brown);color:var(--brown);border-radius:50px;padding:.8rem 2rem}
+.btn-line:hover{background:var(--brown);color:#fbf8f2}
+.emblem{position:relative;width:min(380px,80vw);aspect-ratio:1;margin:auto}
+.emblem .ring{position:absolute;inset:0;border-radius:50%;background:conic-gradient(#f3d36a,#b8862b,#fff,#a9afb9,#f3d36a);animation:spin 14s linear infinite;-webkit-mask:radial-gradient(circle,transparent 62%,#000 63%);mask:radial-gradient(circle,transparent 62%,#000 63%)}
+.emblem .ring2{position:absolute;inset:9%;border-radius:50%;border:2px dashed #e9c46a88;animation:spin 30s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.emblem .core{position:absolute;inset:14%;border-radius:50%;background:radial-gradient(#4a2a10,#1a0c04);display:grid;place-items:center;box-shadow:inset 0 0 40px #000,0 0 60px #b8862b44;animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+.core .rj{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:clamp(4rem,11vw,7.5rem);line-height:1;letter-spacing:-.04em}
+.core svg{position:absolute;top:13%;width:15%;color:#9fd8ff}
+.orbit{position:absolute;inset:-6%;animation:spin 9s linear infinite}
+.orbit i{position:absolute;top:0;left:50%;width:14px;height:14px;background:#f3d36a;transform:rotate(45deg);box-shadow:0 0 14px #f3d36a}
+.orbit.o2{animation-duration:13s;animation-direction:reverse}.orbit.o2 i{background:#e8ebf0;box-shadow:0 0 14px #fff;top:auto;bottom:0}
+.scroll-cue{position:absolute;bottom:1.2rem;left:50%;transform:translateX(-50%);color:var(--gold);font-size:.7rem;letter-spacing:.3em}
+/* sections */
+section{padding:5.5rem 0}
+.sec-title{font-size:clamp(2.2rem,4.5vw,3.4rem);font-weight:600;color:var(--brown)}
+.coll-row{padding:3rem 0;border-bottom:1px solid #4a2c1222}
+.coll-row .num{font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--brown)}
+.coll-row .tag{letter-spacing:.4em;font-size:1.6rem;color:var(--brown);font-family:'Cormorant Garamond',serif;text-transform:uppercase}
+.coll-row h3{font-size:2.3rem;font-weight:500;color:var(--ink)}
+.coll-row p{color:#4b3f35}
+.btn-brown{background:var(--brown);color:#f6e7c8;border-radius:50px;padding:.8rem 1.6rem;font-weight:500;box-shadow:0 8px 20px #4a2c1244}
+.btn-brown:hover{background:#2f1a08;color:#fff;transform:translateY(-2px)}
+.vis{position:relative;aspect-ratio:4/5;border-radius:16px;overflow:hidden;background:radial-gradient(circle at 50% 35%,#5a3a18,#1c1008);display:grid;place-items:center;color:var(--gold2)}
+.vis svg{width:48%;opacity:.85}.vis img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vis.prod{background:radial-gradient(circle at 50% 40%,#fffaf0,#efe3cc);color:var(--gold);box-shadow:0 30px 40px -25px #4a2c1255}
+.chip{color:#2a1a0a;position:absolute;right:12px;bottom:12px;background:#fffc;border-radius:50px;padding:.35rem .9rem;font-size:.78rem;backdrop-filter:blur(4px)}
+.vis:hover svg{transform:scale(1.08)}.vis svg{transition:.4s}
+/* silver */
+#silver{background:linear-gradient(160deg,#f3f4f6,#e4e7ec 55%,#f3f4f6);color:var(--ink)}
+#silver .sec-title{color:var(--brown)}.eyebrow.s{color:#6b7280}
+.s-card{background:#fff;border:1px solid #d9dde3;border-radius:16px;padding:2rem 1.5rem;height:100%;text-align:center;transition:.35s}
+.s-card:hover{transform:translateY(-8px);border-color:#9aa1ad;box-shadow:0 20px 40px #4e2f1214}
+.s-card svg{width:70px;color:#7b8390;margin-bottom:1rem}.s-card h4{font-size:1.5rem;color:var(--ink)}.s-card p{color:#6b7280;font-size:.92rem;margin:0}
+/* about */
+#about{background:#fff}
+.val{border-left:2px solid var(--gold);padding-left:1rem}.val h5{font-family:'Cormorant Garamond',serif;font-size:1.4rem;color:var(--brown)}
+/* contact */
+.ci{display:flex;gap:1rem;margin-bottom:1.4rem}.ci .ic{flex:none;width:46px;height:46px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold)}
+.ci h5{font-family:'Cormorant Garamond',serif;font-size:1.35rem;margin:0}.ci div{color:#5a4d42;line-height:1.7}.ci a{color:var(--brown);text-decoration:none;border-bottom:1px solid var(--gold)}
+.form-control{border-radius:10px;border-color:#4a2c1233;background:#fffdf8}.form-control:focus{border-color:var(--gold);box-shadow:0 0 0 .2rem #b8862b33}
+/* footer */
+.news{background:#f1ece2;padding:3.5rem 0}.news h3{font-family:'Bitter',serif;font-weight:700;font-size:2rem}.news h3 span{color:var(--maroon)}
+.news .form-control{border-radius:50px;padding:.8rem 1.2rem}.btn-maroon{background:var(--maroon);color:#fff;border-radius:50px;padding:.7rem 1.8rem;font-weight:600}.btn-maroon:hover{background:#4d0a12;color:#fff}
+footer{background:#fff;padding:3.5rem 0 1rem}footer h6{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:1.25rem}
+footer h6::after{content:"";display:block;width:36px;height:2px;background:var(--maroon);margin:.5rem 0 1rem}
+footer a{display:block;color:#222;text-decoration:none;margin-bottom:.7rem;font-size:.95rem}footer a:hover{color:var(--maroon)}
+.copy{border-top:1px solid #0001;margin-top:2rem;padding-top:1rem;font-size:.85rem;color:#666}
+.float-btn{position:fixed;left:14px;z-index:99;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;color:#fff;box-shadow:0 6px 16px #0004;transition:.3s}.float-btn:hover{transform:scale(1.1);color:#fff}
+.reveal{opacity:0;transform:translateY(30px);transition:1s}.reveal.in{opacity:1;transform:none}
+/* nav rates */
+.nav-rate{display:flex;flex-direction:column;gap:2px;min-width:150px;padding-left:1.2rem;border-left:1px solid #4e2f1228;font-size:.8rem;line-height:1.25}
+.nav-rate>div{display:flex;justify-content:space-between;align-items:baseline;gap:.9rem}
+.nav-rate .lb{letter-spacing:.08em;color:#7a6650;font-size:.72rem;font-weight:500}
+.nav-rate .vl{color:var(--ink);font-weight:600;font-size:.98rem;font-variant-numeric:tabular-nums}.nav-rate .vl small{color:#7a6650;font-weight:400;font-size:.72rem}
+.nav-rate .up{color:#1f9d55;font-size:.62rem;margin-left:3px}.nav-rate .dn{color:#d64545;font-size:.62rem;margin-left:3px}
+@media(max-width:991px){.nav-rate{min-width:0;padding-left:.7rem;font-size:.72rem}.nav-rate .vl{font-size:.82rem}.nav-rate .lb{font-size:.62rem}.nav-rate>div{gap:.5rem}}
+@media(max-width:420px){.navbar-brand{font-size:.85rem;letter-spacing:.08em}.navbar-brand b{width:32px;height:32px;margin-right:.4rem}.nav-rate{padding-left:.5rem}}
+@media(max-width:576px){.navbar .container{padding-left:.7rem;padding-right:.7rem}.navbar-brand{font-size:.7rem;letter-spacing:.03em;margin-right:0}.navbar-brand b{width:30px;height:30px;margin-right:.35rem;font-size:.75rem}.nav-rate{padding-left:.45rem;margin-right:.5rem!important}.nav-rate .lb{font-size:.56rem}.nav-rate .vl{font-size:.78rem}.navbar-toggler{padding:.2rem .45rem}.navbar-toggler-icon{width:1.2em;height:1.2em}}
+/* shop-by scroller */
+.shopby{position:relative;padding-top:3.5rem}
+.shopby .hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:1.4rem}
+.shopby h3{font-family:'Inter',sans-serif;font-weight:500;font-size:clamp(1.4rem,3vw,1.9rem);margin:0;color:var(--ink)}
+.shopby .all{color:var(--maroon);font-weight:500;text-decoration:none;white-space:nowrap}.shopby .all:hover{text-decoration:underline}
+.scroller{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;cursor:grab;padding-bottom:4px}
+.scroller::-webkit-scrollbar{display:none}.scroller.drag{cursor:grabbing;scroll-snap-type:none;scroll-behavior:auto;user-select:none}
+.s-item{flex:0 0 clamp(230px,30%,300px);scroll-snap-align:start;text-decoration:none;color:var(--ink)}
+.s-item .im{position:relative;aspect-ratio:1;border-radius:10px;overflow:hidden;background:#cdb48d;display:grid;place-items:center;color:#6b4a06;transition:.35s}
+.s-item .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:.5s;-webkit-user-drag:none}
+.s-item:hover .im img{transform:scale(1.06)}.s-item:hover .im{box-shadow:0 14px 28px #4e2f1233}
+.s-item p{margin:.9rem 0 0;font-size:1.1rem;font-weight:500}
+.s-arrow{position:absolute;top:54%;width:34px;height:34px;border-radius:50%;border:0;background:var(--maroon);color:#fff;display:grid;place-items:center;z-index:3;box-shadow:0 4px 12px #0003;transition:.2s}
+.s-arrow.l{left:-10px}.s-arrow.r{right:-10px}.s-arrow:disabled{background:#8d8d8d;opacity:.7;cursor:default}
+@media(max-width:576px){.s-item{flex-basis:70%}.s-arrow{display:none}.shopby .hd{margin-bottom:1rem}}
+img,svg,video{max-width:100%}body{overflow-x:clip}
+@media(max-width:575.98px){.coll-row{padding:2rem 0}.coll-row .vis{aspect-ratio:1/1}.coll-row h3{font-size:1.9rem}.coll-row .tag{font-size:1.25rem}section{padding:4rem 0}}
+@media(max-width:991.98px){#about .vis,#contact .vis{max-width:420px;margin:auto}.coll-row .vis svg{width:40%}.coll-row .chip{font-size:.68rem;padding:.25rem .6rem}}
+@media(max-width:575.98px){.coll-row .vis{border-radius:12px}.coll-row .chip{right:6px;bottom:6px}}
+</style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top" id="top">
+ <div class="container">
+  <a class="navbar-brand" href="#home"><b>RJ</b>RAGESH JEWELLERY</a>
+  <div class="nav-rate ms-auto ms-lg-4 me-3 me-lg-0 order-lg-last" id="navRate" title="Indicative market rate. Final price at the showroom."><div><span class="lb">22K GOLD</span><span class="vl">...</span></div><div><span class="lb">SILVER</span><span class="vl">...</span></div></div>
+  <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
+  <div class="collapse navbar-collapse justify-content-end" id="nav">
+   <ul class="navbar-nav gap-lg-2">
+    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+    <li class="nav-item"><a class="nav-link" href="#collections">Collections</a></li>
+    <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+    <li class="nav-item"><a class="nav-link" href="#contact">Contact Us</a></li>
+   </ul>
+  </div>
+ </div>
+</nav>
+
+<!-- HERO -->
+<header id="home">
+ <div id="sparks"></div>
+ <div class="container position-relative">
+  <div class="row align-items-center gy-5 gx-lg-5">
+   <div class="col-lg-7 text-center text-lg-start">
+    <p class="eyebrow">Meenakshipuram &middot; Nagercoil</p>
+    <h1 class="serif">Where <span class="gold-t">Gold</span><br>meets <span class="silver-t">Silver</span></h1>
+    <p class="lead-s my-4 mx-auto mx-lg-0">Temple harams, bangles, rings, bracelets and jhumkas in gold, plus a shining silver collection, crafted for every celebration.</p>
+    <a href="#collections" class="btn btn-gold me-2 mb-2">Explore Collections</a>
+    <a href="#contact" class="btn btn-line mb-2">Visit Showroom</a>
+   </div>
+   <div class="col-lg-5">
+    <div class="emblem">
+     <div class="ring"></div><div class="ring2"></div>
+     <div class="orbit"><i></i></div><div class="orbit o2"><i></i></div>
+     <div class="core">
+      <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"><path d="M20 30l12-18h36l12 18-30 56z"/><path d="M20 30h60"/></svg>
+      <div class="rj"><span class="gold-t">R</span><span class="silver-t">J</span></div>
+     </div>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="scroll-cue">SCROLL</div>
+</header>
+
+<!-- COLLECTIONS -->
+<section id="collections">
+ <div class="container">
+  <div class="text-center mb-4 reveal"><p class="eyebrow">Our Gold Collections</p><h2 class="sec-title">Crafted to be treasured</h2></div>
+  <div id="collList"></div>
+  <div id="shopEarring" class="reveal"></div>
+ </div>
+</section>
+
+<!-- SILVER -->
+<section id="silver">
+ <div class="container">
+  <div class="text-center mb-5 reveal"><p class="eyebrow s">Silver Collection</p><h2 class="sec-title">Pure silver, <span class="silver-t">everyday shine</span></h2>
+  <p class="mx-auto" style="max-width:36rem;color:#6b7280">Anklets, pooja articles, chains and gift pieces in lustrous silver for homes, festivals and gifting.</p></div>
+  <div class="row g-4" id="silverList"></div>
+ </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+ <div class="container">
+  <div class="row align-items-center gy-5 gx-lg-5">
+   <div class="col-lg-5 reveal"><div class="vis" style="aspect-ratio:1"><img src="images/about.jpg" alt="RJ Jewellery showroom" onerror="this.remove()"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="62" r="22"/><path d="M38 34l7-9h10l7 9-12 12z"/></svg></div></div>
+   <div class="col-lg-7 reveal">
+    <p class="eyebrow">About Us</p>
+    <h2 class="sec-title">Gold and silver, <span style="color:var(--gold)">with trust</span></h2>
+    <p class="text-secondary">RJ Jewellery is a family jewellery showroom in Meenakshipuram, Nagercoil. From bridal harams to daily-wear rings and silver gift pieces, every design is chosen with care and explained honestly, so you buy with confidence.</p>
+    <div class="row g-4 mt-1">
+     <div class="col-md-4"><div class="val"><h5>Gold</h5><small class="text-secondary">Traditional and modern designs for every occasion.</small></div></div>
+     <div class="col-md-4"><div class="val"><h5>Silver</h5><small class="text-secondary">Pooja, gifting and everyday silver pieces.</small></div></div>
+     <div class="col-md-4"><div class="val"><h5>Trust</h5><small class="text-secondary">Clear pricing and friendly guidance in store.</small></div></div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+ <div class="container">
+  <div class="row align-items-center gy-5 gx-lg-5">
+   <div class="col-lg-5 reveal"><div class="vis"><img src="images/showroom.jpg" alt="Jewellery display" onerror="this.remove()"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><path d="M18 15C20 70 38 82 50 82s30-12 32-67"/><circle cx="50" cy="68" r="9"/></svg></div></div>
+   <div class="col-lg-7 reveal">
+    <p class="eyebrow">Visit Our Showroom</p>
+    <h2 class="sec-title mb-2">Experience the beauty<br><span style="color:var(--gold)">in person</span></h2>
+    <p class="text-secondary mb-4">Step into our showroom in Meenakshipuram, Nagercoil, and see the collections in hand with our team to guide you.</p>
+    <div class="ci"><span class="ic">&#128205;</span><div><h5>Address</h5>RJ Jewellery<br>145/4, Police Station Road, Opp. to Malaimalar Office,<br>Meenakshipuram, Nagercoil - 1</div></div>
+    <div class="ci"><span class="ic">&#128339;</span><div><h5>Opening Hours</h5>Monday to Sunday<br>9:30 am to 9:00 pm</div></div>
+    <div class="ci"><span class="ic">&#128222;</span><div><h5>Phone</h5><a href="tel:+918807589669">+91 88075 89669</a></div></div>
+    <div class="ci"><span class="ic">&#9993;</span><div><h5>Email</h5><a href="mailto:info@rjjewellery.com">info@rjjewellery.com</a></div></div>
+    <form id="enq" class="row g-2 mt-3">
+     <div class="col-md-6"><input class="form-control" id="en" placeholder="Your name" required></div>
+     <div class="col-md-6"><input class="form-control" id="ep" placeholder="Phone number" inputmode="tel" required></div>
+     <div class="col-12"><textarea class="form-control" id="em" rows="2" placeholder="What are you looking for?"></textarea></div>
+     <div class="col-12"><button class="btn btn-brown">Enquire on WhatsApp</button></div>
+    </form>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- FOOTER -->
+<div class="news">
+ <div class="container"><div class="row align-items-center g-3">
+  <div class="col-lg-6"><h3>Stay up to date with our<br><span>offers, new arrivals</span> and <span>community</span></h3></div>
+  <div class="col-lg-6"><form id="sub" class="d-flex flex-column flex-sm-row gap-2"><input type="email" class="form-control" placeholder="Enter your mail Address" required><button class="btn btn-maroon text-nowrap">Subscribe Now</button></form><small id="subMsg" class="text-success"></small></div>
+ </div></div>
+</div>
+<footer>
+ <div class="container">
+  <div class="row g-4">
+   <div class="col-6 col-md-4 col-lg"><h6>Go to Know</h6><a href="#home">Home</a><a href="#collections">Collections</a><a href="#about">About Us</a><a href="#contact">Contact Us</a></div>
+   <div class="col-6 col-md-4 col-lg"><h6>Customer Delight</h6><a href="#contact">Contact</a><a href="#contact">Faq</a><a href="#contact">Gift Enquiry</a></div>
+   <div class="col-6 col-md-4 col-lg"><h6>Policies</h6><a href="#">Privacy Policy</a><a href="#">Terms &amp; Conditions</a></div>
+   <div class="col-6 col-md-4 col-lg"><h6>Shop With Confidence</h6><a href="#about">Our Promise</a><a href="#silver">Silver Collection</a></div>
+   <div class="col-6 col-md-4 col-lg"><h6>Useful Links</h6><a href="#contact">Make an Appointment</a><a href="#collections">Offers</a><a href="#collections">New Arrivals</a></div>
+  </div>
+  <div class="copy text-center">&copy; <span id="yr"></span> RJ Jewellery, Meenakshipuram, Nagercoil. All rights reserved.</div>
+ </div>
+</footer>
+<a class="float-btn" style="bottom:78px;background:#2b1642" href="tel:+918807589669" aria-label="Call">&#128222;</a>
+<a class="float-btn" style="bottom:20px;background:#25d366" href="https://wa.me/918807589669" target="_blank" rel="noopener" aria-label="WhatsApp">&#128172;</a>
+
+<script src="vendor/bootstrap.bundle.min.js"></script>
+<script>
+const WA='918807589669';
+const ICON={
+ ring:'<circle cx="50" cy="62" r="22"/><path d="M38 34l7-9h10l7 9-12 12z"/>',
+ bangle:'<ellipse cx="50" cy="50" rx="34" ry="26"/><ellipse cx="50" cy="50" rx="26" ry="18"/>',
+ haram:'<path d="M18 15C20 70 38 82 50 82s30-12 32-67"/><circle cx="50" cy="68" r="9"/>',
+ bracelet:'<ellipse cx="50" cy="50" rx="34" ry="20" stroke-dasharray="2 8" stroke-linecap="round" stroke-width="7"/>',
+ jhumka:'<path d="M50 12v14"/><path d="M32 54a18 18 0 0136 0z"/><path d="M36 54l-4 8M50 54v10M64 54l4 8"/><circle cx="50" cy="74" r="5"/>',
+ anklet:'<ellipse cx="50" cy="50" rx="34" ry="20" stroke-dasharray="1 9" stroke-linecap="round" stroke-width="8"/>',
+ pooja:'<path d="M25 62h50l-8 16H33z"/><path d="M50 26c9 9 9 18 0 24-9-6-9-15 0-24z"/>',
+ chain:'<circle cx="28" cy="50" r="13"/><circle cx="50" cy="50" r="13"/><circle cx="72" cy="50" r="13"/>',
+ gift:'<rect x="22" y="42" width="56" height="38"/><path d="M50 42v38M22 56h56M50 42c-10-16-22-4-10 0M50 42c10-16 22-4 10 0"/>'
+};
+const svg=k=>`<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">${ICON[k]}</svg>`;
+const vis=(k,img,cls='',chip='')=>`<div class="vis ${cls}">${svg(k)}<img src="images/${img}.jpg" alt="" loading="lazy" onerror="this.remove()">${chip?`<span class="chip">${chip}</span>`:''}</div>`;
+const COLL=[
+ {k:'haram',t:'Haram',h:'A statement that stays with you.',d:'Long temple harams in antique and polished gold, with layered links falling to a graceful pendant, made for weddings and festivals.'},
+ {k:'bangle',t:'Bangle',h:'Circles of everyday grace.',d:'Plain, carved and stone-set bangles in gold, light enough for daily wear and rich enough for the big occasion.'},
+ {k:'ring',t:'Ring',h:'Small piece, big moment.',d:'Engagement, couple and daily-wear rings, from simple bands to sparkling stone designs.'},
+ {k:'bracelet',t:'Bracelet',h:'A touch of shine on the wrist.',d:'Delicate chain and beaded bracelets in gold, for gifting or for yourself.'},
+ {k:'jhumka',t:'Earring (Jhumka)',h:'Swing into every celebration.',d:'Classic bell-shaped jhumkas and drops with fine detailing, from light daily pairs to grand bridal ones.'}
+];
+document.getElementById('collList').innerHTML=COLL.map((c,i)=>`
+<div class="coll-row reveal"><div class="row align-items-center g-4 ${i%2?'flex-lg-row-reverse':''}">
+ <div class="col-6 col-lg-4 order-1">${vis(c.k,c.k+'-product','prod')}</div>
+ <div class="col-12 col-lg-4 order-3 order-lg-2"><div class="num">0${i+1}</div><div class="tag">${c.t}</div><h3 class="mt-2">${c.h}</h3><p>${c.d}</p>
+  <a class="btn btn-brown" target="_blank" rel="noopener" href="https://wa.me/${WA}?text=${encodeURIComponent('Hi, I want to see your '+c.t+' collection')}">View ${c.t} Collection &rarr;</a></div>
+ <div class="col-6 col-lg-4 order-2 order-lg-3">${vis(c.k,c.k+'-model','',i%2?'Worn by our model':'On our model')}</div>
+</div></div>`).join('');
+const SIL=[
+ {k:'anklet',t:'Anklets',d:'Kolusu and payal in classic and modern styles.'},
+ {k:'pooja',t:'Pooja Items',d:'Lamps, plates and articles for home worship.'},
+ {k:'chain',t:'Chains & Bracelets',d:'Light everyday silver for men and women.'},
+ {k:'gift',t:'Gift Articles',d:'Silver gifts for weddings, birthdays and festivals.'}
+];
+document.getElementById('silverList').innerHTML=SIL.map(s=>`<div class="col-sm-6 col-lg-3 reveal"><div class="s-card">${svg(s.k)}<h4>${s.t}</h4><p>${s.d}</p></div></div>`).join('');
+// sparkles
+document.getElementById('sparks').innerHTML=Array.from({length:28},()=>`<span class="spark" style="left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${Math.random()*4}s"></span>`).join('');
+// active nav link on scroll (custom scrollspy)
+const navLinks=[...document.querySelectorAll('.navbar-nav .nav-link')],
+ spySecs=navLinks.map(a=>document.querySelector(a.getAttribute('href')));
+const setActive=()=>{
+ const y=scrollY+120;let cur=0;
+ spySecs.forEach((s,i)=>{if(s&&s.offsetTop<=y)cur=i});
+ if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)cur=spySecs.length-1;
+ navLinks.forEach((a,i)=>a.classList.toggle('active',i===cur));
+};
+setActive();addEventListener('scroll',setActive,{passive:true});addEventListener('resize',setActive);
+// navbar solid on scroll
+const nb=document.querySelector('.navbar'),onS=()=>nb.classList.toggle('solid',scrollY>40);onS();addEventListener('scroll',onS);
+// close mobile menu on click
+document.querySelectorAll('.nav-link').forEach(a=>a.addEventListener('click',()=>{const m=document.getElementById('nav');m.classList.contains('show')&&bootstrap.Collapse.getOrCreateInstance(m).hide()}));
+// reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+// enquiry via WhatsApp
+document.getElementById('enq').addEventListener('submit',e=>{e.preventDefault();
+ const m=`Hi RJ Jewellery, I am ${en.value} (${ep.value}). ${em.value}`;open(`https://wa.me/${WA}?text=${encodeURIComponent(m)}`,'_blank')});
+// newsletter (static demo: connect to your mail service)
+document.getElementById('sub').addEventListener('submit',e=>{e.preventDefault();subMsg.textContent='Thank you for subscribing!';e.target.reset()});
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+// ===== Daily gold & silver rates in the navigation (auto-update) =====
+// Free keyless sources: gold-api.com (XAU/XAG in USD per ounce) + frankfurter.app (USD to INR).
+// Spot price differs from the local jeweller rate (duty, GST, margin). Adjust the two numbers below
+// until the menu rate matches the shop's own board rate (example: 1.05 = add 5%).
+const RATE={goldAdj:1,silverAdj:1,refreshMs:10*60*1000};
+const inr=(n,d=0)=>'\u20B9'+n.toLocaleString('en-IN',{minimumFractionDigits:d,maximumFractionDigits:d});
+function showRates(d,stale){
+ const day=new Date().toDateString();let o=JSON.parse(localStorage.getItem('rj_open')||'null');
+ if(!o||o.day!==day){o={day,g22:d.g22,s:d.s};localStorage.setItem('rj_open',JSON.stringify(o))}
+ const ar=(a,b)=>{const p=(a-b)/b*100;return Math.abs(p)<0.005?'':`<span class="${p>0?'up':'dn'}">${p>0?'\u25B2':'\u25BC'}</span>`};
+ const row=(l,v,d,a,b)=>`<div><span class="lb">${l}</span><span class="vl">${inr(v,d)}<small>/g</small>${ar(a,b)}</span></div>`;
+ const el=document.getElementById('navRate');
+ el.innerHTML=row('22K GOLD',d.g22,0,d.g22,o.g22)+row('SILVER',d.s,d.s<1000?2:0,d.s,o.s);
+ el.title=`24K Gold ${inr(d.g24)}/g | ${stale?'Last updated ':'Updated '}${new Date(d.t).toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit'})} | Indicative rate, final price at the showroom`;
+}
+async function fromManual(){ // optional: shop edits rates.json each morning (set today's date) to show the exact board rate
+ const r=await fetch('rates.json?'+Date.now(),{cache:'no-store'});
+ if(!r.ok)throw 0;const x=await r.json();
+ const t=new Date(),today=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');
+ if(x.date!==today||!x.g22||!x.silver)throw 0;
+ return {g22:+x.g22,g24:x.g22*24/22,s:+x.silver,t:Date.now()};
+}
+async function fromPublic(){ // automatic live rate: plain JavaScript calls the free APIs directly (no PHP, no jQuery needed)
+ const [g,s,fx]=await Promise.all([
+  fetch('https://api.gold-api.com/price/XAU').then(r=>r.json()),
+  fetch('https://api.gold-api.com/price/XAG').then(r=>r.json()),
+  fetch('https://api.frankfurter.app/latest?from=USD&to=INR').then(r=>r.json())]);
+ const oz=31.1034768,x=fx.rates.INR,g24=g.price/oz*x*RATE.goldAdj;
+ return {g24,g22:g24*22/24,s:s.price/oz*x*RATE.silverAdj,t:Date.now()};
+}
+async function loadRates(){
+ try{
+  let d;try{d=await fromManual()}catch(e){d=await fromPublic()}
+  if(!isFinite(d.g22)||!isFinite(d.s))throw 0;
+  localStorage.setItem('rj_rates',JSON.stringify(d));showRates(d,false);
+ }catch(e){
+
+  const c=JSON.parse(localStorage.getItem('rj_rates')||'null');
+  if(c)showRates(c,true);else document.getElementById('navRate').innerHTML='<div><span class="lb">RATES</span><span class="vl"><a href="tel:+918807589669" class="text-reset text-decoration-none">Call us</a></span></div>';
+ }
+}
+loadRates();setInterval(loadRates,RATE.refreshMs);
+
+// ===== Shop-by scroller (reusable): shopSection(elementId, title, items) =====
+function shopSection(id,title,items,icon){
+ const root=document.getElementById(id);if(!root)return;
+ root.innerHTML=`<div class="shopby"><div class="hd"><h3>${title}</h3><a class="all" href="#contact">View All &rarr;</a></div>
+ <button class="s-arrow l" aria-label="Previous">&#10094;</button><button class="s-arrow r" aria-label="Next">&#10095;</button>
+ <div class="scroller">${items.map(i=>`<a class="s-item" target="_blank" rel="noopener" draggable="false" href="https://wa.me/${WA}?text=${encodeURIComponent('Hi, I want to see '+i.t+' '+i.cat)}"><div class="im">${svg(icon)}<img src="images/${i.img}.jpg" alt="${i.t}" loading="lazy" draggable="false" onerror="this.remove()"></div><p>${i.t}</p></a>`).join('')}</div></div>`;
+ const sc=root.querySelector('.scroller'),L=root.querySelector('.l'),R=root.querySelector('.r');
+ const step=()=>(sc.querySelector('.s-item').offsetWidth+24)*(innerWidth>992?2:1);
+ const upd=()=>{L.disabled=sc.scrollLeft<4;R.disabled=sc.scrollLeft+sc.clientWidth>=sc.scrollWidth-4};
+ L.onclick=()=>sc.scrollBy({left:-step()});R.onclick=()=>sc.scrollBy({left:step()});
+ sc.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
+ // mouse drag to scroll
+ let down=false,sx=0,sl=0,moved=false;
+ sc.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;moved=false;sx=e.clientX;sl=sc.scrollLeft});
+ addEventListener('pointermove',e=>{if(!down)return;const dx=e.clientX-sx;if(Math.abs(dx)>5){moved=true;sc.classList.add('drag')}sc.scrollLeft=sl-dx});
+ addEventListener('pointerup',()=>{if(!down)return;down=false;sc.classList.remove('drag');setTimeout(upd,60)});
+ sc.addEventListener('click',e=>{if(moved){e.preventDefault();moved=false}},true);
+}
+shopSection('shopEarring','Shop By Earring Type',[
+ {t:'Elegant Drops',img:'earring-drops'},{t:'Classic Bali',img:'earring-bali'},{t:'Dangler',img:'earring-dangler'},
+ {t:'Jhumka',img:'earring-jhumka'},{t:'Studs',img:'earring-studs'},{t:'Chandbali',img:'earring-chandbali'}
+].map(x=>({...x,cat:'earrings'})),'jhumka');
+</script>
+</body>
+</html>
